@@ -1,0 +1,22 @@
+{
+  "_说明": "「导出 HTML 快照」玩家版默认过滤配置。defaultBoardRegex 是通用板名剔则；perNote 按笔记 id 覆盖。卡级剧透规则在 snapshot.cjs（代码层），不在此配。",
+  "defaultBoardRegex": "主线|暗线|悬念|线索链|KP|下次查|预告",
+  "perNote": {
+    "proj_hillvan_mindmap": {
+      "excludeBoards": [
+        "主线 · 篡位与归来",
+        "三条暗线 · 如何咬合",
+        "时间线 · 世界内事件",
+        "线索链 · 四线汇合",
+        "未解悬念 · 下次查什么",
+        "附录 · 规则 / 物品 / 原文"
+      ],
+      "_原因": "KP 真相板 + 模组原文板；快照弹窗里可手动重新勾选"
+    },
+    "proj_lover_in_the_ice": {
+      "blockPlayers": true,
+      "excludeBoardRegex": ".*",
+      "_原因": "KP 机密笔记：根板总纲也是 KP 机密，玩家版直接封死；要分享请用整份并确认群内都是 KP"
+    }
+  }
+}
